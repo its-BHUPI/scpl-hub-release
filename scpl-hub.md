@@ -1,6 +1,6 @@
 <%*
 // SCPL Hub - this small file only starts the hub. The hub itself is downloaded once, then keeps itself up to date.
-const HUB_VERSION = "3.0.3";
+const HUB_VERSION = "3.0.4";
 // RELEASE NOTES: 3.0.2: opens faster, adds the Home page, and updates itself from now on.
 
 // >>> LOCAL SETTINGS (this block is KEPT as it is when the hub updates itself - change these settings only here) >>>
