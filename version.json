@@ -1,5 +1,5 @@
 {
-  "version": "3.0.7",
-  "notes": "This is version 3.0.7. From now on you always see the full number.",
-  "sha256": "b99fd13231ec83b30f0ad8737ac5370844bfb54f70b4a27ba603c2cbf3674e4a"
+  "version": "3.0.8",
+  "notes": "a new look for Home and the hub, and many small mistakes repaired. At the bottom Home shows how many notes are at HQ, and the version.",
+  "sha256": "5c715fc3da2c3898337dccdf0c9abd717dbe36a58de8d9f433a5267110e2762b"
 }
