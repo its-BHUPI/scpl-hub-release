@@ -1,5 +1,5 @@
 {
-  "version": "3.0.6",
-  "notes": "Your SCPL notes can now be copied to HQ. You are asked first.",
-  "sha256": "51cb45dba4772688f75220ed7c30aa981aacad16367bcbdc6f08bdc35612c0ee"
+  "version": "3.0.7",
+  "notes": "This is version 3.0.7. From now on you always see the full number.",
+  "sha256": "b99fd13231ec83b30f0ad8737ac5370844bfb54f70b4a27ba603c2cbf3674e4a"
 }
