@@ -1,7 +1,7 @@
 <%*
 // SCPL Hub - this small file only starts the hub. The hub itself is downloaded once, then keeps itself up to date.
-const HUB_VERSION = "3.0.4";
-// RELEASE NOTES: 3.0.2: opens faster, adds the Home page, and updates itself from now on.
+const HUB_VERSION = "3.0.5";
+// RELEASE NOTES: 3.0.5: Your SCPL notes can now be copied to HQ. You are asked first.
 
 // >>> LOCAL SETTINGS (this block is KEPT as it is when the hub updates itself - change these settings only here) >>>
 const AUTO_UPDATE = true;       // false = this vault never updates itself

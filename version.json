@@ -1,5 +1,5 @@
 {
-  "version": "3.0.4",
-  "notes": "opens faster, adds the Home page, and updates itself from now on.",
-  "sha256": "2abe15097835e26e16c24a919bf97b254124e604ec90791d745dae32c0cc1b69"
+  "version": "3.0.5",
+  "notes": "Your SCPL notes can now be copied to HQ. You are asked first.",
+  "sha256": "b3c50f86ba5decfa9c0b2a12c67a822228ef378e3b1ecc0ec96de4f97d921046"
 }
